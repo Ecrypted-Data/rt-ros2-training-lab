@@ -10,6 +10,7 @@ from rclpy.node import Node
 from sensor_msgs.msg import Image
 from vision_msgs.msg import Detection2D, Detection2DArray
 
+from .config import DEFAULTS, PARAMETERS, PROFILES
 from .detection import detect_ball
 from .trace import Trace, image_qos, stamp_ns
 
@@ -21,19 +22,17 @@ class Detector(Node):
         self.policy = self.declare_parameter("pending_policy", "inline").value
         self.delay = self.declare_parameter("simulated_delay_ms", 0).value / 1000
         trace_dir = self.declare_parameter("trace_dir", "").value
-        self.declare_parameters("", [
-            ("hsv_low", [0, 65, 45]),
-            ("hsv_high", [16, 255, 255]),
-            ("minimum_fill", 0.58),
-            ("minimum_radius", 7.0),
-            ("maximum_radius_fraction", 0.13),
-        ])
-        defaults = {p.name: p.value for p in self.get_parameters([
-            "hsv_low", "hsv_high", "minimum_fill", "minimum_radius", "maximum_radius_fraction",
-        ])}
+        self.profile = self.declare_parameter("profile", "debug").value
+        if self.profile not in PROFILES:
+            raise ValueError(f"Expected profile in {PROFILES}, got {self.profile!r}.")
+        self.lock_parameters = self.profile == "competition"
+        self.declare_parameters("", list(DEFAULTS.items()))
+        defaults = {p.name: p.value for p in self.get_parameters(list(PARAMETERS))}
         if self.policy not in ("inline", "fifo") or depth < 1:
             raise ValueError("Expected a positive subscription depth and inline or fifo.")
-        self.get_logger().info(f"Effective minimum_fill={defaults['minimum_fill']}")
+        self.get_logger().info(
+            f"profile={self.profile} locked={self.lock_parameters} "
+            f"Effective minimum_fill={defaults['minimum_fill']}")
         self.thresholds = defaults
         self.add_on_set_parameters_callback(self.validate)
         self.add_post_set_parameters_callback(self.load_thresholds)
@@ -51,6 +50,10 @@ class Detector(Node):
         self.get_logger().info(f"subscription_depth={depth} pending_policy={self.policy}")
 
     def validate(self, parameters):
+        if self.lock_parameters and any(
+                p.name in self.thresholds or p.name == "profile" for p in parameters):
+            return SetParametersResult(
+                successful=False, reason="competition profile: detector parameters are read-only")
         proposed = self.thresholds | {p.name: p.value for p in parameters if p.name in self.thresholds}
         low, high = proposed["hsv_low"], proposed["hsv_high"]
         if len(low) != 3 or len(high) != 3:
