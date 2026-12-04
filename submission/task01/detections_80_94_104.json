@@ -1,0 +1,37 @@
+[
+  {
+    "clip_frame": 80,
+    "stamp_ns": 1700000002666666666,
+    "frame_id": "camera_optical_frame",
+    "detections": 1,
+    "boxes": [
+      [
+        108.0,
+        82.0,
+        60.0,
+        60.0
+      ]
+    ]
+  },
+  {
+    "clip_frame": 94,
+    "stamp_ns": 1700000003133333333,
+    "frame_id": "camera_optical_frame",
+    "detections": 0,
+    "boxes": []
+  },
+  {
+    "clip_frame": 104,
+    "stamp_ns": 1700000003466666666,
+    "frame_id": "camera_optical_frame",
+    "detections": 1,
+    "boxes": [
+      [
+        47.0,
+        111.0,
+        70.0,
+        70.0
+      ]
+    ]
+  }
+]

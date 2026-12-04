@@ -1,0 +1,34 @@
+[INFO] [launch]: All log files can be found below /home/dking/.ros/log/2026-12-02-08-54-49-945899-LAPTOP-8186IR8U-22585
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [video_source-1]: process started with pid [22598]
+[INFO] [detector-2]: process started with pid [22599]
+[INFO] [preview-3]: process started with pid [22600]
+[detector-2] [INFO] [1796172891.112932376] [detector]: profile=debug locked=False Effective minimum_fill=0.58
+[video_source-1] [INFO] [1796172891.179068460] [video_source]: Source started at 30 fps
+[detector-2] [INFO] [1796172891.234862529] [detector]: subscription_depth=1 pending_policy=fifo pending_capacity=10
+[preview-3] [INFO] [1796172892.250260792] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172893.221109499] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172894.219858188] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172895.219813340] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172896.219571973] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172897.220060687] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172898.219624180] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172898.340410357] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172898.392313986] [preview]: STATE STALE
+[preview-3] [INFO] [1796172899.219927928] [preview]: STATS received=18 valid=1 detected=0
+[video_source-1] [INFO] [1796172899.224409452] [video_source]: Frame 30
+[preview-3] [INFO] [1796172900.219577994] [preview]: STATS received=37 valid=1 detected=0
+[video_source-1] [INFO] [1796172900.224460504] [video_source]: Frame 60
+[preview-3] [INFO] [1796172901.219877801] [preview]: STATS received=57 valid=1 detected=0
+[video_source-1] [INFO] [1796172901.224595204] [video_source]: Frame 90
+[video_source-1] [INFO] [1796172902.123653680] [video_source]: END_OF_INPUT frames=116
+[preview-3] [INFO] [1796172902.220378083] [preview]: STATS received=76 valid=1 detected=0
+[preview-3] [INFO] [1796172903.144450785] [preview]: STATE STREAM_LOST
+[preview-3] [INFO] [1796172903.219930408] [preview]: STATS received=85 valid=1 detected=0
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [preview-3]: sending signal 'SIGINT' to process[preview-3]
+[INFO] [detector-2]: sending signal 'SIGINT' to process[detector-2]
+[INFO] [video_source-1]: sending signal 'SIGINT' to process[video_source-1]
+[INFO] [video_source-1]: process has finished cleanly [pid 22598]
+[INFO] [preview-3]: process has finished cleanly [pid 22600]
+[INFO] [detector-2]: process has finished cleanly [pid 22599]

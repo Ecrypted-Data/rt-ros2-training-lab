@@ -1,0 +1,76 @@
+[INFO] [launch]: All log files can be found below /home/dking/.ros/log/2026-12-02-08-28-29-516915-LAPTOP-8186IR8U-12680
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ros2-1]: process started with pid [12684]
+[INFO] [detector-2]: process started with pid [12685]
+[INFO] [preview-3]: process started with pid [12686]
+[ros2-1] [INFO] [1796171310.364776938] [rosbag2_player]: Set rate to 1
+[ros2-1] [INFO] [1796171310.384024401] [rosbag2_player]: Playback until timestamp: -1
+[ros2-1] [INFO] [1796171310.384476459] [rosbag2_player]: Sleep 5000000000 ns
+[detector-2] [INFO] [1796171310.729245441] [detector]: profile=debug locked=False Effective minimum_fill=0.58
+[detector-2] [INFO] [1796171310.842496485] [detector]: subscription_depth=10 pending_policy=inline
+[preview-3] [INFO] [1796171311.485622141] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796171312.456585757] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796171313.454803394] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796171315.627010936] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796171316.454364034] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796171316.837363666] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796171317.454136138] [preview]: STATS received=20 valid=20 detected=0
+[preview-3] [INFO] [1796171318.453862089] [preview]: STATS received=50 valid=50 detected=0
+[preview-3] [INFO] [1796171319.451158156] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796171319.453797036] [preview]: STATS received=80 valid=80 detected=1
+[preview-3] [INFO] [1796171319.516654649] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796171320.183080493] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796171320.316549447] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796171320.383185679] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796171320.453979021] [preview]: STATS received=110 valid=110 detected=9
+[preview-3] [INFO] [1796171320.483301633] [preview]: STATE NO_DETECTION
+[INFO] [ros2-1]: process has finished cleanly [pid 12684]
+[preview-3] [INFO] [1796171321.154690414] [preview]: STATE STREAM_LOST
+[preview-3] [INFO] [1796171321.454205879] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171322.454935077] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171323.454885490] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171324.454712223] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171325.454024874] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171326.454919282] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171327.454302166] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171328.454916292] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171329.454369292] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171330.454207185] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171331.454180719] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171332.454852942] [preview]: STATS received=116 valid=116 detected=9
+[preview-3] [INFO] [1796171333.454501345] [preview]: STATS received=116 valid=116 detected=9
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [preview-3]: sending signal 'SIGINT' to process[preview-3]
+[INFO] [detector-2]: sending signal 'SIGINT' to process[detector-2]
+[preview-3] Traceback (most recent call last):
+[preview-3]   File "/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/preview", line 33, in <module>
+[detector-2] Traceback (most recent call last):
+[detector-2]   File "/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/detector", line 33, in <module>
+[detector-2]     sys.exit(load_entry_point('ball-vision', 'console_scripts', 'detector')())
+[detector-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detector-2]   File "/home/dking/rt-ros2-training-lab/ros2_ws/build/ball_vision/ball_vision/detector.py", line 137, in main
+[preview-3]     sys.exit(load_entry_point('ball-vision', 'console_scripts', 'preview')())
+[preview-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detector-2]     node.destroy_node()
+[detector-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1958, in destroy_node
+[preview-3]   File "/home/dking/rt-ros2-training-lab/ros2_ws/build/ball_vision/ball_vision/preview.py", line 77, in main
+[preview-3]     node.destroy_node()
+[preview-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[detector-2]     self.destroy_subscription(self._subscriptions[0])
+[detector-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1854, in destroy_subscription
+[preview-3]     self.destroy_service(self._services[0])
+[preview-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1889, in destroy_service
+[detector-2]     subscription.destroy()
+[detector-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/subscription.py", line 101, in destroy
+[detector-2]     self.handle.destroy_when_not_in_use()
+[detector-2] KeyboardInterrupt
+[preview-3]     self._wake_executor()
+[preview-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 307, in _wake_executor
+[preview-3]     executor.wake()
+[preview-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 346, in wake
+[preview-3]     self._guard.trigger()
+[preview-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/guard_condition.py", line 34, in trigger
+[preview-3]     self.__gc.trigger_guard_condition()
+[preview-3] KeyboardInterrupt
+[ERROR] [preview-3]: process has died [pid 12686, exit code -2, cmd '/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/preview --ros-args --params-file /tmp/launch_params_0597o6et'].
+[ERROR] [detector-2]: process has died [pid 12685, exit code -2, cmd '/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/detector --ros-args --params-file /home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/share/ball_vision/config/debug.yaml --params-file /tmp/launch_params_mva_w8_v'].

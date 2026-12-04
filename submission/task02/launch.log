@@ -1,0 +1,95 @@
+[INFO] [launch]: All log files can be found below /home/dking/.ros/log/2026-12-02-08-26-24-070352-LAPTOP-8186IR8U-11120
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [video_source-1]: process started with pid [11124]
+[INFO] [detector-2]: process started with pid [11125]
+[INFO] [preview-3]: process started with pid [11126]
+[detector-2] [INFO] [1796171185.431946735] [detector]: profile=debug locked=False Effective minimum_fill=0.58
+[video_source-1] [INFO] [1796171185.474260090] [video_source]: Source started at 15 fps
+[detector-2] [INFO] [1796171185.585389154] [detector]: subscription_depth=10 pending_policy=inline
+[preview-3] [INFO] [1796171185.636768481] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796171186.120900119] [preview]: STATS received=8 valid=8 detected=0
+[video_source-1] [INFO] [1796171186.451816625] [video_source]: Frame 15
+[preview-3] [INFO] [1796171187.121102330] [preview]: STATS received=23 valid=23 detected=0
+[video_source-1] [INFO] [1796171187.451623772] [video_source]: Frame 30
+[preview-3] [INFO] [1796171188.121186361] [preview]: STATS received=38 valid=38 detected=0
+[video_source-1] [INFO] [1796171188.451922008] [video_source]: Frame 45
+[preview-3] [INFO] [1796171189.120926582] [preview]: STATS received=53 valid=53 detected=0
+[video_source-1] [INFO] [1796171189.451547366] [video_source]: Frame 60
+[preview-3] [INFO] [1796171190.121324934] [preview]: STATS received=68 valid=68 detected=0
+[video_source-1] [INFO] [1796171190.451407026] [video_source]: Frame 75
+[preview-3] [INFO] [1796171190.788823948] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796171190.921734718] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796171191.120820239] [preview]: STATS received=83 valid=83 detected=2
+[video_source-1] [INFO] [1796171191.451932802] [video_source]: Frame 90
+[preview-3] [INFO] [1796171192.121458298] [preview]: STATS received=98 valid=98 detected=2
+[preview-3] [INFO] [1796171192.256069777] [preview]: STATE DETECTED
+[video_source-1] [INFO] [1796171192.452275298] [video_source]: Frame 105
+[preview-3] [INFO] [1796171192.525258234] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796171192.656051833] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796171192.856013097] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796171193.121030140] [preview]: STATS received=113 valid=113 detected=9
+[video_source-1] [INFO] [1796171193.451527697] [video_source]: Frame 120
+[preview-3] [INFO] [1796171194.120772886] [preview]: STATS received=128 valid=128 detected=9
+[video_source-1] [INFO] [1796171194.451733723] [video_source]: Frame 135
+[preview-3] [INFO] [1796171195.122186604] [preview]: STATS received=143 valid=143 detected=9
+[video_source-1] [INFO] [1796171195.452415361] [video_source]: Frame 150
+[preview-3] [INFO] [1796171196.121032530] [preview]: STATS received=158 valid=158 detected=9
+[video_source-1] [INFO] [1796171196.455023041] [video_source]: Frame 165
+[preview-3] [INFO] [1796171197.120904862] [preview]: STATS received=173 valid=173 detected=9
+[video_source-1] [INFO] [1796171197.451876881] [video_source]: Frame 180
+[preview-3] [INFO] [1796171198.120915146] [preview]: STATS received=188 valid=188 detected=9
+[video_source-1] [INFO] [1796171198.451589890] [video_source]: Frame 195
+[preview-3] [INFO] [1796171199.121091963] [preview]: STATS received=203 valid=203 detected=9
+[video_source-1] [INFO] [1796171199.451245670] [video_source]: Frame 210
+[preview-3] [INFO] [1796171200.121303990] [preview]: STATS received=218 valid=218 detected=9
+[video_source-1] [INFO] [1796171200.451566400] [video_source]: Frame 225
+[preview-3] [INFO] [1796171200.895681548] [preview]: STATE STALE
+[preview-3] [INFO] [1796171201.121041147] [preview]: STATS received=229 valid=229 detected=9
+[preview-3] [INFO] [1796171201.154628220] [preview]: STATE NO_DETECTION
+[video_source-1] [INFO] [1796171201.651522623] [video_source]: Frame 240
+[preview-3] [INFO] [1796171202.120937384] [preview]: STATS received=244 valid=244 detected=9
+[video_source-1] [INFO] [1796171202.651918084] [video_source]: Frame 255
+[preview-3] [INFO] [1796171203.120998167] [preview]: STATS received=259 valid=259 detected=9
+[video_source-1] [INFO] [1796171203.652201094] [video_source]: Frame 270
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [preview-3]: sending signal 'SIGINT' to process[preview-3]
+[INFO] [detector-2]: sending signal 'SIGINT' to process[detector-2]
+[INFO] [video_source-1]: sending signal 'SIGINT' to process[video_source-1]
+[preview-3] Traceback (most recent call last):
+[preview-3]   File "/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/preview", line 33, in <module>
+[preview-3]     sys.exit(load_entry_point('ball-vision', 'console_scripts', 'preview')())
+[preview-3]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[preview-3]   File "/home/dking/rt-ros2-training-lab/ros2_ws/build/ball_vision/ball_vision/preview.py", line 77, in main
+[detector-2] Traceback (most recent call last):
+[detector-2]   File "/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/detector", line 33, in <module>
+[detector-2]     sys.exit(load_entry_point('ball-vision', 'console_scripts', 'detector')())
+[detector-2]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[detector-2]   File "/home/dking/rt-ros2-training-lab/ros2_ws/build/ball_vision/ball_vision/detector.py", line 137, in main
+[detector-2]     node.destroy_node()
+[detector-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[preview-3]     node.destroy_node()
+[preview-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1962, in destroy_node
+[preview-3]     self.destroy_service(self._services[0])
+[preview-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1886, in destroy_service
+[detector-2]     self.destroy_service(self._services[0])
+[detector-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1886, in destroy_service
+[detector-2]     service.destroy()
+[detector-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/service.py", line 123, in destroy
+[detector-2]     self.__service.destroy_when_not_in_use()
+[preview-3]     service.destroy()
+[preview-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/service.py", line 123, in destroy
+[preview-3]     self.__service.destroy_when_not_in_use()
+[preview-3] KeyboardInterrupt
+[detector-2] KeyboardInterrupt
+[video_source-1] Traceback (most recent call last):
+[video_source-1]   File "/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/video_source", line 33, in <module>
+[video_source-1]     sys.exit(load_entry_point('ball-vision', 'console_scripts', 'video_source')())
+[video_source-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[video_source-1]   File "/home/dking/rt-ros2-training-lab/ros2_ws/build/ball_vision/ball_vision/video_source.py", line 65, in main
+[video_source-1]     node.close()
+[video_source-1]   File "/home/dking/rt-ros2-training-lab/ros2_ws/build/ball_vision/ball_vision/video_source.py", line 54, in close
+[video_source-1]     self.video.release()
+[video_source-1] KeyboardInterrupt
+[ERROR] [preview-3]: process has died [pid 11126, exit code -2, cmd '/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/preview --ros-args --params-file /tmp/launch_params_42ad2lrl'].
+[ERROR] [video_source-1]: process has died [pid 11124, exit code -2, cmd '/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/video_source --ros-args --params-file /tmp/launch_params_ym1fq622'].
+[ERROR] [detector-2]: process has died [pid 11125, exit code -2, cmd '/home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/lib/ball_vision/detector --ros-args --params-file /home/dking/rt-ros2-training-lab/ros2_ws/install/ball_vision/share/ball_vision/config/debug.yaml --params-file /tmp/launch_params_0pgq0xij'].

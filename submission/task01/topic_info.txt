@@ -1,0 +1,74 @@
+===== /camera/image_raw
+Type: sensor_msgs/msg/Image
+
+Publisher count: 0
+
+Subscription count: 1
+
+Node name: detector
+Node namespace: /
+Topic type: sensor_msgs/msg/Image
+Topic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.61.fb.8d.31.73.e8.00.00.00.00.00.00.15.04
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+===== /ball/detection
+Type: vision_msgs/msg/Detection2DArray
+
+Publisher count: 1
+
+Node name: detector
+Node namespace: /
+Topic type: vision_msgs/msg/Detection2DArray
+Topic type hash: RIHS01_214274120007f4a683866481336b70310268cfa107aebe9d594a6acf75bda968
+Endpoint type: PUBLISHER
+GID: 01.0f.61.fb.8d.31.73.e8.00.00.00.00.00.00.13.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 2
+
+Node name: rosbag2_recorder
+Node namespace: /
+Topic type: vision_msgs/msg/Detection2DArray
+Topic type hash: RIHS01_214274120007f4a683866481336b70310268cfa107aebe9d594a6acf75bda968
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.61.fb.6b.31.3f.9f.00.00.00.00.00.00.26.04
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: preview
+Node namespace: /
+Topic type: vision_msgs/msg/Detection2DArray
+Topic type hash: RIHS01_214274120007f4a683866481336b70310268cfa107aebe9d594a6acf75bda968
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.61.fb.8e.31.ee.b1.00.00.00.00.00.00.13.04
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+

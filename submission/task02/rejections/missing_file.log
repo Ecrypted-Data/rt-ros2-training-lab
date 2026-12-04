@@ -1,0 +1,4 @@
+[INFO] [launch]: All log files can be found below /home/dking/.ros/log/2026-12-02-08-27-45-144789-LAPTOP-8186IR8U-12227
+[INFO] [launch]: Default logging verbosity is set to INFO
+[ERROR] [launch]: Caught exception in launch (see debug for traceback): Invalid ball_vision configuration: config file not found: /home/dking/rt-ros2-training-lab/cases/params/nope.yaml
+exit=1

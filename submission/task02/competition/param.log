@@ -1,0 +1,4 @@
+initial: Double value is: 0.58
+set minimum_fill -> 1.0:
+Setting parameter failed: competition profile: detector parameters are read-only
+final: Double value is: 0.58

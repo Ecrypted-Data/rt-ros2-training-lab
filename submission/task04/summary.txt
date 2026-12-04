@@ -1,0 +1,45 @@
+任务四 预览实时性、复盘完整性与暂停恢复证据（ROS_DOMAIN_ID=42）
+================================================================
+
+一、统一条件
+  30 FPS，50 ms 处理补足，订阅深度 1，Best Effort，结果有效期 100 ms。
+  fifo: 节点内部按到达顺序保留最多 10 帧。
+  latest: 节点内部只保留 1 个待处理帧，新帧替换旧帧。
+
+二、结果
+  A fifo   : published=116 processed=85 skipped=31 received=85
+             valid=1 over=84 age_p95=472.7 ms app_wait_p95=419.52 ms
+             raw_recorded=116 raw_missing=0
+  A latest : published=116 processed=76 skipped=40 received=76
+             valid=76 over=0 age_p95=85.03 ms app_wait_p95=31.45 ms
+             raw_recorded=116 raw_missing=0
+  B latest : published=101 processed=66 skipped=35 received=66
+             valid=66 over=0 age_p95=84.77 ms app_wait_p95=31.28 ms
+             raw_recorded=101 raw_missing=0
+
+三、判断
+  预览对象是实时检测结果与标注图；100 ms 内的结果才算有效。
+  fifo 保序但积压，85 个结果只有 1 个有效，P95 472.7 ms；
+  latest 牺牲部分帧（跳过 40/116），但 76 个结果全部有效，P95 85.03 ms。
+  选择 latest。两组原图都完整入包（missing=0），复盘完整性达标；
+  检测消息只覆盖被处理帧，未处理帧可离线由原图重算。
+  B 片段使用同一 latest 设置：66/66 有效，P95 84.77 ms，raw_missing=0，
+  结论未被推翻。
+
+四、暂停两秒再恢复（循环链路，30 FPS）
+  pause_applied_ns   = 1796172867681513454
+  STALE              = 1796172867769236276  (+87.72 ms)
+  STREAM_LOST        = 1796172868170050759  (+488.54 ms)
+  resume_applied_ns  = 1796172869684880210  (暂停 2.003 s)
+  first_new_result   = 1796172869693551588  (+8.67 ms)
+  源帧时间戳间隙      = 2.032991041 s（frame 64 -> 65）
+  状态记录：STATE STALE -> STATE STREAM_LOST ->（恢复）STATE NO_DETECTION
+  STATS 从 received=63 继续增长到 89、119。
+
+五、文件
+  results.csv                 三组 summary 合并
+  pause_timeline.csv/json     暂停恢复时间线
+  task04_pause/pause.log      精确暂停/恢复时间
+  task04_pause/launch.log     状态记录
+  task04_pause/trace/*.csv    源与预览时间戳
+  各运行目录下的 summary.csv、missing_raw.csv、launch.log

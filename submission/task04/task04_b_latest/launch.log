@@ -1,0 +1,124 @@
+[INFO] [launch]: All log files can be found below /home/dking/.ros/log/2026-12-02-08-49-37-801201-LAPTOP-8186IR8U-20768
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [video_source-1]: process started with pid [20771]
+[INFO] [detector-2]: process started with pid [20772]
+[INFO] [preview-3]: process started with pid [20773]
+[detector-2] [INFO] [1796172578.900763280] [detector]: profile=debug locked=False Effective minimum_fill=0.58
+[video_source-1] [INFO] [1796172578.972735246] [video_source]: Source started at 30 fps
+[detector-2] [INFO] [1796172579.037074660] [detector]: subscription_depth=1 pending_policy=latest pending_capacity=1
+[preview-3] [INFO] [1796172580.053374816] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172581.018770053] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172582.018735149] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172583.018873532] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172584.018343632] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172585.018976092] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172586.018382804] [preview]: STATS received=0 valid=0 detected=0
+[preview-3] [INFO] [1796172586.453880646] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172586.593420080] [preview]: STATE STALE
+[preview-3] [INFO] [1796172586.606682528] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172586.693537516] [preview]: STATE STALE
+[preview-3] [INFO] [1796172586.709244936] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172586.793676883] [preview]: STATE STALE
+[preview-3] [INFO] [1796172586.811995067] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172586.893823266] [preview]: STATE STALE
+[preview-3] [INFO] [1796172586.914075640] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172586.944894431] [preview]: STATE STALE
+[preview-3] [INFO] [1796172586.964718933] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172586.993574729] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.015797415] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172587.018092659] [preview]: STATS received=12 valid=12 detected=5
+[preview-3] [INFO] [1796172587.066882053] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.168663235] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.169821090] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.218771730] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.220085618] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.268877397] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.270557422] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.318350251] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.321090411] [preview]: STATE NO_DETECTION
+[video_source-1] [INFO] [1796172587.345383168] [video_source]: Frame 30
+[preview-3] [INFO] [1796172587.369024497] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.371991342] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.418338995] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.423224752] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.468541351] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.473573602] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.518780033] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.524559074] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.568720867] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.575808208] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172587.618131914] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.627557652] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.668669848] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.677436776] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.718303779] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.728249619] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.768393318] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.779748048] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172587.819152938] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.832783172] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172587.918338375] [preview]: STATE STALE
+[preview-3] [INFO] [1796172587.934381434] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172587.985352082] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172588.018276799] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.019175213] [preview]: STATS received=31 valid=31 detected=8
+[preview-3] [INFO] [1796172588.036043615] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172588.118755774] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.138674509] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172588.219348922] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.240871174] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172588.318186593] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.342962828] [preview]: STATE NO_DETECTION
+[video_source-1] [INFO] [1796172588.345394004] [video_source]: Frame 60
+[preview-3] [INFO] [1796172588.419129761] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.460790686] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172588.493377783] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.513819775] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172588.593365830] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.615133817] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172588.868560493] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.870015508] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172588.918218565] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.919923326] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172588.968398870] [preview]: STATE STALE
+[preview-3] [INFO] [1796172588.970698470] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.018414306] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.019176057] [preview]: STATS received=50 valid=50 detected=9
+[preview-3] [INFO] [1796172589.021427502] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.068358083] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.072281956] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.118338358] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.126902449] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.168344590] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.177674472] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.218224864] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.228827787] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.268485093] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.280033432] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.318213833] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.332162564] [preview]: STATE NO_DETECTION
+[video_source-1] [INFO] [1796172589.345255446] [video_source]: Frame 90
+[preview-3] [INFO] [1796172589.418769675] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.438569586] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172589.518799945] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.540639782] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.618324506] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.643040084] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172589.694123603] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.695706354] [preview]: STATE DETECTED
+[preview-3] [INFO] [1796172589.718914055] [preview]: STATE STALE
+[video_source-1] [INFO] [1796172589.744071861] [video_source]: END_OF_INPUT frames=101
+[preview-3] [INFO] [1796172589.745099956] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.793392958] [preview]: STATE STALE
+[preview-3] [INFO] [1796172589.795581814] [preview]: STATE NO_DETECTION
+[preview-3] [INFO] [1796172589.818524767] [preview]: STATE STALE
+[preview-3] [INFO] [1796172590.018712719] [preview]: STATS received=66 valid=66 detected=13
+[preview-3] [INFO] [1796172590.318526762] [preview]: STATE STREAM_LOST
+[preview-3] [INFO] [1796172591.018712056] [preview]: STATS received=66 valid=66 detected=13
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [preview-3]: sending signal 'SIGINT' to process[preview-3]
+[INFO] [detector-2]: sending signal 'SIGINT' to process[detector-2]
+[INFO] [video_source-1]: sending signal 'SIGINT' to process[video_source-1]
+[INFO] [preview-3]: process has finished cleanly [pid 20773]
+[INFO] [video_source-1]: process has finished cleanly [pid 20771]
+[INFO] [detector-2]: process has finished cleanly [pid 20772]

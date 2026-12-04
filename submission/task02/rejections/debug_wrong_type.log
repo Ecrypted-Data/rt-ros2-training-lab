@@ -1,0 +1,4 @@
+[INFO] [launch]: All log files can be found below /home/dking/.ros/log/2026-12-02-08-27-43-598165-LAPTOP-8186IR8U-12203
+[INFO] [launch]: Default logging verbosity is set to INFO
+[ERROR] [launch]: Caught exception in launch (see debug for traceback): Invalid ball_vision configuration: minimum_fill: expected a double, got int 1; write 1.0
+exit=1

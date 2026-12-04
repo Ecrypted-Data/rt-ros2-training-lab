@@ -1,0 +1,12 @@
+{
+  "pause_applied_ns": 1796172867681513454,
+  "stale_ns": 1796172867769236276,
+  "stream_lost_ns": 1796172868170050759,
+  "resume_applied_ns": 1796172869684880210,
+  "first_new_result_ns": 1796172869693551588,
+  "pause_duration_s": 2.003,
+  "stale_delay_ms": 87.72,
+  "stream_lost_delay_ms": 488.54,
+  "recovery_delay_ms": 8.67,
+  "source_stamp_gap_s": 2.032991041
+}

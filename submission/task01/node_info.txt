@@ -1,0 +1,48 @@
+===== /video_source
+Unable to find node '/video_source'
+===== /rosbag2_player
+Unable to find node '/rosbag2_player'
+===== /detector
+/detector
+  Subscribers:
+    /camera/image_raw: sensor_msgs/msg/Image
+  Publishers:
+    /ball/debug_image: sensor_msgs/msg/Image
+    /ball/detection: vision_msgs/msg/Detection2DArray
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /detector/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /detector/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /detector/get_parameters: rcl_interfaces/srv/GetParameters
+    /detector/get_type_description: type_description_interfaces/srv/GetTypeDescription
+    /detector/list_parameters: rcl_interfaces/srv/ListParameters
+    /detector/set_parameters: rcl_interfaces/srv/SetParameters
+    /detector/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+
+===== /preview
+/preview
+  Subscribers:
+    /ball/detection: vision_msgs/msg/Detection2DArray
+  Publishers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /preview/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /preview/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /preview/get_parameters: rcl_interfaces/srv/GetParameters
+    /preview/get_type_description: type_description_interfaces/srv/GetTypeDescription
+    /preview/list_parameters: rcl_interfaces/srv/ListParameters
+    /preview/set_parameters: rcl_interfaces/srv/SetParameters
+    /preview/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+

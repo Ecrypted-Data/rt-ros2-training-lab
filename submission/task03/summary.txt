@@ -1,0 +1,45 @@
+任务三 快照服务与复查动作证据（ROS_DOMAIN_ID=42）
+=================================================
+
+一、服务接口
+  /preview/save_snapshot  std_srvs/srv/Trigger
+
+二、无帧（启动时 paused=true，尚未取消暂停）
+  response:
+    success=False
+    message='No annotated image cached; unpause /video_source and wait for a frame'
+  未创建文件。
+
+三、有帧（ros2 param set /video_source paused false 后）
+  response:
+    success=True
+    message='Saved annotated image:
+      /home/dking/rt-ros2-training-lab/runs/task03_evidence/snapshots/
+      snapshot_1796172158827320588.png'
+  文件：416x300 PNG，带绿色检测圈。
+  stamp=1796172158827320588 -> source frame 79 -> clip frame 79，
+  preview 对应该帧 detections=1。
+
+四、动作：请求 75 起 30 帧
+  Feedback: 10 frames, 2 detections
+  Feedback: 20 frames, 2 detections
+  Feedback: 30 frames, 6 detections
+  Status: SUCCEEDED
+  Result: Completed requested segment; frames=30; detections=6
+  验收帧 75..104 中 79、80、101、102、103、104 检出球，共 6 帧。
+
+五、动作：15 起 90 帧，0.5 s 后取消
+  Feedback: 10 frames, 0 detections
+  Feedback: 20 frames, 0 detections
+  Cancellation acknowledged
+  Status: CANCELED
+  Result: Canceled; these counts are partial; frames=22; detections=0
+  22 只包含取消前已处理的帧。
+
+六、文件
+  service.log                 服务类型、无帧失败、有帧成功
+  snapshots/snapshot_*.png    保存的标注图
+  review_success.log          完整动作进度与终态
+  review_cancel.log           取消动作进度与终态
+  launch.log                  运行日志
+  trace/source.csv, preview.csv

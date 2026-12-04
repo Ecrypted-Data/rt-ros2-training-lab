@@ -1,0 +1,2 @@
+pause_applied_ns,stale_ns,stream_lost_ns,resume_applied_ns,first_new_result_ns,pause_duration_s,stale_delay_ms,stream_lost_delay_ms,recovery_delay_ms,source_stamp_gap_s
+1796172867681513454,1796172867769236276,1796172868170050759,1796172869684880210,1796172869693551588,2.003,87.72,488.54,8.67,2.032991041

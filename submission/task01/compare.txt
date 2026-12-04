@@ -1,0 +1,5 @@
+Recorded raw stamps: 116
+Raw stamps without detections messages: original=0, replay=0
+Result stamps without recorded raw frame: original=0, replay=0
+Paired stamps: 116, empty/non-empty mismatches: 0
+Maximum paired box coordinate/size difference: 0 px

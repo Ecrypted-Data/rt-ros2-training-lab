@@ -1,0 +1,14 @@
+std_srvs/srv/Trigger
+--- no frame yet (video_source paused) ---
+waiting for service to become available...
+requester: making request: std_srvs.srv.Trigger_Request()
+
+response:
+std_srvs.srv.Trigger_Response(success=False, message='No annotated image cached; unpause /video_source and wait for a frame')
+
+--- unpause and save first annotated frame with a detection ---
+Set parameter successful
+pause result: True
+snapshot success=True message=Saved annotated image: /home/dking/rt-ros2-training-lab/runs/task03_evidence/snapshots/snapshot_1796172158827320588.png
+--- review action: requested range ---
+--- review action: cancel after 0.5 s ---

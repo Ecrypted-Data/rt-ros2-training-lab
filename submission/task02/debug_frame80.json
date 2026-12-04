@@ -1,0 +1,27 @@
+[
+  {
+    "source_index": 80,
+    "clip_frame": 80,
+    "stamp_ns": 1796171190850182165,
+    "after_set": false,
+    "frame_id": "camera_optical_frame",
+    "detections": 1,
+    "boxes": [
+      [
+        108.0,
+        82.0,
+        60.0,
+        60.0
+      ]
+    ]
+  },
+  {
+    "source_index": 196,
+    "clip_frame": 80,
+    "stamp_ns": 1796171198583501475,
+    "after_set": true,
+    "frame_id": "camera_optical_frame",
+    "detections": 0,
+    "boxes": []
+  }
+]

@@ -1,0 +1,14 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796171182.215026275] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796171182.215052237] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1796171182.221191976] [rosbag2_recorder]: Starting recording to 'runs/task02_debug_bag'
+[INFO] [1796171182.224488406] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796171182.224559984] [rosbag2_recorder]: Recording...
+[INFO] [1796171182.224682189] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1796171185.580500965] [rosbag2_recorder]: Subscribed to topic '/ball/detection'
+[INFO] [1796171185.580618814] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1796171185.580634661] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1796171203.632669420] [rosbag2_recorder]: Pausing recording.
+[INFO] [1796171203.633043486] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796171203.635141743] [rosbag2_recorder]: Recording stopped
+[INFO] [1796171203.639024399] [rosbag2_recorder]: Event publisher thread: Exited

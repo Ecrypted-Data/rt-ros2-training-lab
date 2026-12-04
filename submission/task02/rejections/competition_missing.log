@@ -1,0 +1,4 @@
+[INFO] [launch]: All log files can be found below /home/dking/.ros/log/2026-12-02-08-27-42-817239-LAPTOP-8186IR8U-12200
+[INFO] [launch]: Default logging verbosity is set to INFO
+[ERROR] [launch]: Caught exception in launch (see debug for traceback): Invalid ball_vision configuration: /home/dking/rt-ros2-training-lab/cases/params/explicit_default.yaml: competition profile requires every detector parameter; missing ['hsv_low', 'hsv_high', 'minimum_radius', 'maximum_radius_fraction']
+exit=1

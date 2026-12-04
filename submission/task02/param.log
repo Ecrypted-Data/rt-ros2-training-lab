@@ -1,0 +1,4 @@
+before: Double value is: 0.58
+set minimum_fill -> 1.0
+Set parameter successful
+after: Double value is: 1.0

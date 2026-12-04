@@ -1,0 +1,46 @@
+任务二 配置校验与运行中改参证据（ROS_DOMAIN_ID=42）
+====================================================
+
+一、校验入口
+  ros2 launch ball_vision ball_pipeline.launch.py \
+    video:="$PWD/assets/clip_a.mp4" config:=<yaml> profile:=<debug|competition>
+  启动前由 ball_vision.config.validate_config 校验；失败时不启动任何节点，退出码 1。
+
+二、显式合法值 / 缺失
+  debug + cases/params/explicit_default.yaml（仅 minimum_fill: 0.58）
+    -> 启动成功；profile=debug locked=False Effective minimum_fill=0.58
+    -> 片段 A 第 80 帧 detections=1（中心 108,82，尺寸 60x60）
+  competition + config/competition.yaml（五个参数完整）
+    -> 启动成功；profile=competition locked=True Effective minimum_fill=0.58
+    -> 第 80 帧 detections=1（中心 108,82，尺寸 60x60）
+  competition + cases/params/explicit_default.yaml（缺四个参数）
+    -> 启动前退出：competition profile requires every detector parameter;
+       missing ['hsv_low', 'hsv_high', 'minimum_radius', 'maximum_radius_fraction']
+
+三、错类型 / 节点名错配 / 文件缺失
+  cases/params/wrong_type.yaml（minimum_fill: 1，整数）
+    -> 启动前退出：minimum_fill: expected a double, got int 1; write 1.0
+  cases/params/wrong_node.yaml（顶层 old_detector）
+    -> 启动前退出：expected node 'detector', found ['old_detector']
+  不存在的文件
+    -> 启动前退出：config file not found: .../nope.yaml
+
+四、运行中改参（debug）
+  基线 minimum_fill=0.58：
+    source_index=80 clip_frame=80 stamp_ns=1796171190850182165
+    detections=1 boxes=[[108.0,82.0,60.0,60.0]]
+  ros2 param set /detector minimum_fill 1.0
+    -> Set parameter successful；随后 param get 返回 1.0
+  同一片段帧再次经过（source_index=196，stamp 晚于改参完成时间）：
+    stamp_ns=1796171198583501475 detections=0 boxes=[]
+
+五、比赛模式运行时锁定
+  ros2 param set /detector minimum_fill 1.0
+    -> Setting parameter failed: competition profile: detector parameters are read-only
+  随后 param get 仍为 0.58。
+
+六、文件
+  launch.log / param.log / debug_frame80.csv / debug_frame80.json
+  competition/{launch.log,param.log,frame80.json,record.log}
+  rejections/*.log
+  explicit_default/{launch.log,frame80.json}
